@@ -57,6 +57,13 @@
                 "url": "https://github.com/StylishThemes/GitHub-Custom-Emojis",
                 "browsers": ["Userscript"],
                 "support_enterprise": false
+            },
+            {
+                "name": "CueParcel",
+                "description": "Selects GitHub issue and pull-request context and packages it into structured, source-grounded briefs for AI coding agents.",
+                "url": "https://github.com/kallist/CueParcel",
+                "browsers": ["Chrome"],
+                "support_enterprise": false
             }
         ]
     },
