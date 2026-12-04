@@ -57,6 +57,13 @@
                 "url": "https://github.com/StylishThemes/GitHub-Custom-Emojis",
                 "browsers": ["Userscript"],
                 "support_enterprise": false
+            },
+            {
+                "name": "Git Your PRs Together",
+                "description": "See whose turn it is on a pull request, jump to unread review replies, and find what needs re-review in GitHub's pull request dashboard.",
+                "url": "https://github.com/yerenutku/git-your-prs-together",
+                "browsers": ["Chrome", "Firefox"],
+                "support_enterprise": false
             }
         ]
     },
