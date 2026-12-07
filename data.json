@@ -57,6 +57,13 @@
                 "url": "https://github.com/StylishThemes/GitHub-Custom-Emojis",
                 "browsers": ["Userscript"],
                 "support_enterprise": false
+            },
+            {
+                "name": "Emojery",
+                "description": "Adds emoji reactions beside the Star button of a repository and the Like buttons of other supported sites, with public counts.",
+                "url": "https://github.com/khasky/emojery",
+                "browsers": ["Chrome", "Firefox"],
+                "support_enterprise": false
             }
         ]
     },
