@@ -118,6 +118,13 @@
                 "url": "https://github.com/onmyway133/github-extended",
                 "browsers": ["Chrome"],
                 "support_enterprise": false
+            },
+            {
+                "name": "Repo HTML",
+                "description": "Adds a Preview button next to Raw that shows HTML files as finished pages, in private repositories too. Scripts run without network access.",
+                "url": "https://github.com/sherman-yang/github-html-preview",
+                "browsers": ["Chrome"],
+                "support_enterprise": false
             }
         ]
     },

@@ -25,6 +25,7 @@ A curated list of awesome browser extensions for GitHub. Inspired by [awesome-py
 * [GitHub TOC](https://github.com/summerblue/github-toc) <a href="https://github.com/summerblue/github-toc"><img alt="Supports Chrome" title="Chrome" src="icons/Chrome.png" width="16"></a> - Generate TOC (Table of Content) for GitHub readme and GitHub Wiki.
 * [GitHub Repo Size](https://github.com/harshjv/github-repo-size) <a href="https://github.com/harshjv/github-repo-size"><img alt="Supports Chrome" title="Chrome" src="icons/Chrome.png" width="16"></a> - Automatically adds repository size to GitHub’s repository summary.
 * [GitHub Extended](https://github.com/onmyway133/github-extended) <a href="https://github.com/onmyway133/github-extended"><img alt="Supports Chrome" title="Chrome" src="icons/Chrome.png" width="16"></a> - Discover more repositories in profile page.
+* [Repo HTML](https://github.com/sherman-yang/github-html-preview) <a href="https://github.com/sherman-yang/github-html-preview"><img alt="Supports Chrome" title="Chrome" src="icons/Chrome.png" width="16"></a> - Adds a Preview button next to Raw that shows HTML files as finished pages, in private repositories too. Scripts run without network access.
 
 ## Eyecandy
 
